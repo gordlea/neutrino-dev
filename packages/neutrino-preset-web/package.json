@@ -36,7 +36,7 @@
     "neutrino-middleware-style-loader": "^5.4.0",
     "ramda": "^0.23.0",
     "webpack": "^2.3.1",
-    "webpack-dev-server": "^2.4.1",
+    "webpack-dev-server": "^5.2.4",
     "worker-loader": "^0.8.0"
   },
   "peerDependencies": {
